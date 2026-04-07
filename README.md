@@ -1,39 +1,47 @@
+# 🏆 Bullet Storm Revenge 5.0 — Scores & Custom UI
+A SpriteKit shoot-em-up with a persistent high-score system and fully custom in-game UI.
 
-# 🚀 Getting Started
+---
 
-## 1. Clone the Repo
+## 🤔 What this is
+This project extends Bullet Storm Revenge with a high-score leaderboard stored locally and a custom-designed HUD built directly in SpriteKit. It shows how to persist and retrieve scores using UserDefaults, display them in a styled score screen, and build custom SKLabelNode and SKSpriteNode layouts for in-game UI. The most polished entry in the series.
+
+## ✅ Why you'd use it
+- **Persistent score system** — Demonstrates how to save, load, and rank high scores with UserDefaults
+- **Custom SpriteKit HUD** — Shows how to build score displays, health bars, and UI overlays using SKNode hierarchies
+- **Score screen UI** — Covers building a styled leaderboard/results screen entirely within SpriteKit
+
+## 📺 Watch on YouTube
+[![Watch on YouTube](https://img.shields.io/badge/YouTube-Watch%20the%20Tutorial-red?style=for-the-badge&logo=youtube)](https://youtu.be/rcm5skVQooo)
+
+> This project was built for the [NoahDoesCoding YouTube channel](https://www.youtube.com/@NoahDoesCoding97).
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repo
 ```bash
-git clone https://github.com/NDCSwift/REPO-NAME.git
-cd REPO-NAME
+git clone https://github.com/NDCSwift/SpriteKit---BulletStormRevenge-5.0-Scores-Custom.git
+cd SpriteKit---BulletStormRevenge-5.0-Scores-Custom
 ```
-Or select “Clone Git Repository…” when Xcode launches.
 
-⸻
+### 2. Open in Xcode
+Double-click `BulletStormRevenge.xcodeproj`.
 
-## 2. Open in Xcode
-	•	Double-click the .xcodeproj or .xcworkspace.
+### 3. Set Your Development Team
+In Xcode: **TARGET → Signing & Capabilities → Team** — select your team.
 
-⸻
+### 4. Update the Bundle Identifier
+Change `com.example.MyApp` to a unique reverse-domain ID.
 
-## 3. Set Your Development Team
+## 🛠️ Notes
+- SpriteKit games run in the Simulator but feel best on a real device.
+- This is part of an ongoing series — check the channel for earlier versions.
+- If you see a code signing error, verify Team and Bundle ID are set.
 
-In Xcode, navigate to:
+## 📦 Requirements
+- Xcode 15+
+- iOS 16+
 
-TARGET → Signing & Capabilities → Team
-	
-    •	Select your personal or organizational team.
-
-⸻
-
-## 4. Update the Bundle Identifier
-	•	Change com.example.MyApp to a unique identifier (e.g., com.yourname.MyApp).
-
-⸻
-
-🛠️ Notes
-
-	•	If you see a code signing error, check that Team and Bundle ID are set.
-	•	If building for a device, ensure your provisioning profile supports the required capabilities (Push, iCloud, etc.).
-
-📺 YouTube
-[Click here to check out the guide on YouTube](https://youtu.be/rcm5skVQooo)
+📺 [Watch the guide on YouTube](https://youtu.be/rcm5skVQooo)
